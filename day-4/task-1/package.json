@@ -1,0 +1,12 @@
+{
+  "name": "task-board-api",
+  "version": "1.0.0",
+  "description": "Team task board API with Express middleware and validation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1"
+  }
+}
