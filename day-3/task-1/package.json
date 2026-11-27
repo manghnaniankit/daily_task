@@ -1,0 +1,12 @@
+{
+  "name": "fooddash-schema-demo",
+  "version": "1.0.0",
+  "description": "MongoDB schema and index demo for food delivery dashboard",
+  "main": "demo.js",
+  "scripts": {
+    "start": "node demo.js"
+  },
+  "dependencies": {
+    "mongoose": "^8.8.0"
+  }
+}
