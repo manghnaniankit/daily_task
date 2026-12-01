@@ -1,0 +1,13 @@
+{
+  "name": "pet-care-booking",
+  "version": "1.0.0",
+  "description": "Pet care booking service with Express, Mongoose, and Docker Compose",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "mongoose": "^8.8.0"
+  }
+}
